@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+train.csv
+test.csv
+credit_score_clean.csv
+credit_model.joblib
+app_meta.json
+results_summary.json
